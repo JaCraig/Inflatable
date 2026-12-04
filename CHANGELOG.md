@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [versionize](https://github.com/versionize/versionize) for commit guidelines.
 
+<a name="6.0.1"></a>
+## [6.0.1](https://www.github.com/JaCraig/Inflatable/releases/tag/v6.0.1) (2026-12-04)
+
+### Bug Fixes
+
+* Bump the dependencies group with 1 update ([dddd91f](https://www.github.com/JaCraig/Inflatable/commit/dddd91fd78a80ba92c80316e5d822aa794c2184e))
+
+### Other
+
+* Merge pull request #503 from JaCraig/dependabot/nuget/dot-config/dependencies-e4a59442af ([05a49fd](https://www.github.com/JaCraig/Inflatable/commit/05a49fd33119b38fb579e2b3e5487413344701da))
+* Change Dependabot workflow trigger to pull_request ([fe1c272](https://www.github.com/JaCraig/Inflatable/commit/fe1c272a18bd62f36118982203697f8c939b2c09))
+
 <a name="6.0.0"></a>
 ## [6.0.0](https://www.github.com/JaCraig/Inflatable/releases/tag/v6.0.0) (2026-11-13)
 
